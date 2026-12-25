@@ -17,95 +17,118 @@ table{width:100%;border-collapse:collapse;margin:20px 0;font-size:16px}
 th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--line)}
 section[lang=en]{border-top:3px solid var(--ink);margin-top:64px;padding-top:32px;line-height:1.6}
 #zh{padding-top:28px}footer{height:64px}
-mark{color:inherit;padding:1px 5px;border-radius:3px;background:var(--fill)}
 @media(max-width:480px){table{font-size:15px}}
 </style></head><body>
 <header><div><h1>吸吸合體私隱政策</h1>
-<p>生效日期：2026 年 12 月 23 日</p>
+<p>生效日期：2026 年 12 月 26 日</p>
 <nav><a href="#zh">繁體中文</a><a href="#en">English</a><a href="support.html">支援 Support</a></nav></div></header>
 <main>
 <section id="zh" lang="zh-Hant">
 <p>本政策說明 iOS 遊戲「吸吸合體」（英文名：Dust Munchers，下稱「遊戲」）會處理什麼資料、怎樣使用，以及你有什麼選擇。遊戲由 CS CHAN（下稱「我們」）提供。</p>
 <table><thead><tr><th>資料</th><th>由誰處理</th><th>用途</th></tr></thead><tbody>
-<tr><td>遊戲進度、金幣、造型和設定</td><td>只存放在你的裝置</td><td>讓你繼續遊戲</td></tr>
+<tr><td>遊戲進度、金幣、造型、設定、信箱和每日獎勵紀錄</td><td>只存放在你的裝置</td><td>讓你繼續遊戲</td></tr>
+<tr><td>排行榜的玩家編號、名稱和遊戲成績（只限參加者）</td><td>我們（存放在 Cloudflare）</td><td>運作網上排行榜</td></tr>
+<tr><td>連線到遊戲伺服器時的 IP 位址</td><td>我們（經 Cloudflare 處理，不存入資料庫）</td><td>接收信件、運作排行榜和限制請求次數</td></tr>
 <tr><td>裝置、使用情況和廣告資料</td><td>Unity（廣告服務）</td><td>顯示和量度廣告</td></tr>
 <tr><td>購買和付款</td><td>Apple</td><td>完成和恢復購買</td></tr>
 </tbody></table>
 
 <h2>1. 我們自己處理的資料</h2>
-<p>遊戲不需要註冊帳戶。遊戲進度、金幣、造型、設定、每日觀看廣告次數、免廣告卡狀態和已處理的 App Store 交易編號都儲存在你的裝置，不會上傳給我們，我們也沒有儲存玩家資料的伺服器。如果你開啟了 iCloud 或電腦備份，這些資料可能會包括在你自己的備份之內。</p>
-<p>除下文所述的廣告服務外，遊戲沒有使用其他第三方分析或當機回報工具。</p>
+<p>遊戲不需要註冊帳戶。遊戲進度、金幣、造型、設定、每日觀看廣告次數、收到的信件和其已讀及已領狀態、每日登入獎勵的領取紀錄、免廣告卡狀態和已處理的 App Store 交易編號都儲存在你的裝置。除非你參加網上排行榜（見第 2 節），否則我們不會收到任何遊戲進度。如果你開啟了 iCloud 或電腦備份，這些資料可能會包括在你自己的備份之內。</p>
+<p><strong>線上信箱：</strong>無論你有沒有參加排行榜，遊戲都會在開啟、返回大廳或切換回遊戲時，自動連線到我們的伺服器查看有沒有新信件，目前不能關閉。這項請求不包含玩家編號或遊戲進度，所有玩家收到的內容都一樣，我們也不會記錄誰收過、看過或領取過信件。伺服器由 Cloudflare 提供，連線時必須處理你的 IP 位址和一般連線資料才能回應，也會用 IP 位址限制短時間內的請求次數，但我們不會把它存入資料庫。</p>
+<p><strong>每日登入獎勵：</strong>只在你的裝置計算和記錄，不會上傳。</p>
+<p>除下文所述的廣告服務和我們放在 Cloudflare 的遊戲伺服器外，遊戲沒有使用其他第三方服務來收集分析資料或當機報告。</p>
 <p>如果你用電郵聯絡我們，我們會收到你的電郵地址和你提供的內容，只會用來回覆和處理你的查詢。</p>
 
-<h2>2. 廣告（Unity Ads）</h2>
+<div><h2>2. 網上排行榜</h2>
+<p>排行榜是自願參加的，不參加也可以照常遊玩。在你按「加入」之前，遊戲不會為排行榜上傳任何資料。加入後，我們會在伺服器儲存：</p>
+<ul><li><strong>玩家身分：</strong>隨機產生的玩家編號，以及由遊戲用詞語和四位數字組成的名稱。你可以換另一個名稱，但不能自行輸入。</li><li><strong>總成績：</strong>清潔總分和累計吸入，以及達到這些分數的時間。</li><li><strong>每關成績：</strong>最佳清潔度、吸入塵怪數和遊玩秒數。</li><li><strong>遊戲環境：</strong>平台（iOS、Android 或其他）和遊戲版本。</li><li><strong>保安和防作弊資料：</strong>用來核實你身分的密鑰的雜湊值（不是密鑰本身）、遊玩時間額度、當日改名次數和日期、可疑分數的標記，以及建立和最後更新時間。</li></ul>
+<p>你的裝置也會儲存玩家編號、密鑰、名稱和分數，用來繼續更新你的成績。</p>
+<p>其他玩家只會看到你的名稱、排行榜分數和排名，不會看到玩家編號。可疑的分數可能會被隱藏。</p>
+<p>這些資料只用於運作排行榜和防止作弊，不會用於廣告或追蹤，也不會交給 Unity。我們不會為排行榜收集你的真實姓名、電郵、電話、Apple 帳戶、廣告識別碼或位置。</p>
+<p>排行榜的伺服器和資料庫由 Cloudflare 提供，它以資料處理者的身分按我們的指示處理資料。連線時，Cloudflare 必須處理你的 IP 位址才能回應，我們的伺服器也會用它限制短時間內的請求次數，但不會把它存入排行榜資料庫。我們選擇把資料庫放在亞太區，但不能保證實際位置，而連線亦可能由你附近的 Cloudflare 機房處理，所以資料可能會在你所在地以外處理。詳情請看 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 私隱政策</a>。</p></div>
+
+<h2>3. 廣告（Unity Ads）</h2>
 <p>遊戲使用 Unity Ads 顯示插頁廣告，以及由你自行選擇觀看的獎勵廣告。Unity 的程式會在遊戲內自動收集資料。根據 Unity 公佈的說明，當中包括：</p>
 <ul><li>裝置識別碼和 Unity 編配的使用者識別碼</li><li>IP 位址，以及大概位置，例如所在國家或地區</li><li>裝置型號、語言、螢幕大小和網絡類型</li><li>在遊戲內的互動，以及看過或點按過的廣告</li><li>購買紀錄</li><li>廣告程式的效能資料</li><li>你舉報廣告時提交的內容</li></ul>
 <p>Unity 使用這些資料來選擇、顯示和量度廣告，進行分析，防止欺詐，以及維持和改善其服務。Unity 會以資料控制者的身分，按照自己的政策處理這些資料，並可能在其他國家或地區處理。詳情請看 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 遊戲玩家及應用程式使用者私隱政策</a>和 <a href="https://unity.com/legal/privacy-policy">Unity 私隱政策</a>。</p>
 <p>遊戲會透過 iOS 詢問你是否允許「追蹤」。如果你允許，Unity 可以取得你的廣告識別碼（IDFA），用來顯示更合適的廣告和量度廣告成效。如果你拒絕，Unity 不會取得 IDFA，但仍會收集上述其他資料來提供廣告。無論你怎樣選擇，都可以照常遊玩和領取廣告獎勵。</p>
 <p>購買免廣告卡後，遊戲不會再顯示插頁廣告。由於你仍可選擇觀看獎勵廣告，Unity 的程式會繼續運作和收集資料。</p>
 
-<h2>3. 遊戲內購買</h2>
+<h2>4. 遊戲內購買</h2>
 <p>免廣告卡、補滿體力和金幣包都經 Apple App Store 購買。付款由 Apple 處理，我們不會收到你的信用卡號碼或其他付款資料。遊戲會從 Apple 取得交易結果，用來發放你購買的項目，或恢復免廣告卡。Apple 亦會向我們提供銷售報告。詳情請看 <a href="https://www.apple.com/legal/privacy/">Apple 私隱政策</a>。</p>
 
-<h2>4. 分享資料</h2>
-<p>我們不會以你的個人資料換取金錢。不過，在美國加州等地，為廣告目的向 Unity 提供資料，可能會被法律視為「出售」或「分享」個人資料。你可以按第 6 節的方法拒絕。遊戲內的資料只會按上文所述由 Unity 和 Apple 處理，或在法律要求時披露。我們只會與為使用者資料提供與本政策及 Apple《App 審查指引》相同或同等保護的第三方分享資料。</p>
+<h2>5. 分享資料</h2>
+<p>我們不會以你的個人資料換取金錢。不過，在美國加州等地，為廣告目的向 Unity 提供資料，可能會被法律視為「出售」或「分享」個人資料。你可以按第 7 節的方法拒絕。遊戲內的資料只會按上文所述由 Unity、Apple 和 Cloudflare 處理、在排行榜公開，或在法律要求時披露。我們只會與為使用者資料提供與本政策及 Apple《App 審查指引》相同或同等保護的第三方分享資料。</p>
 
-<h2>5. 保留和刪除</h2>
-<ul><li><strong>遊戲存檔：</strong>保留在你的裝置，刪除遊戲就會一併刪除。備份內的副本由你自行管理，還原備份可能會帶回存檔。</li><li><strong>你發給我們的電郵：</strong>只保留至處理完你的查詢和不再需要為止，你亦可以隨時要求我們刪除。</li><li><strong>Unity 持有的資料：</strong>按 Unity 的政策保留。Unity 表示，部分用於防止欺詐和保安的識別碼最多可保留 24 個月。</li><li><strong>Apple 持有的購買紀錄：</strong>按 Apple 的政策保留。</li></ul>
+<h2>6. 保留和刪除</h2>
+<ul><li><strong>遊戲存檔（包括信箱和每日獎勵紀錄）：</strong>保留在你的裝置，刪除遊戲就會一併刪除。備份內的副本由你自行管理，還原備份可能會帶回存檔。</li><li><strong>排行榜資料：</strong>你可以隨時在遊戲設定頁按「刪除排行榜資料」，重設遊戲存檔也會一併刪除。有網絡時會即時從伺服器刪除；沒有網絡時會即時停止上傳，並在遊戲下次連線時刪除。備份內的副本最多再保留 7 日。如果連續 365 日沒有新分數，資料會自動刪除。只移除遊戲並不會刪除伺服器上的資料，所以請先在設定頁刪除。如果已經移除遊戲，請電郵告訴我們你的排行榜名稱和大約分數，讓我們核實和處理。</li><li><strong>你發給我們的電郵：</strong>只保留至處理完你的查詢和不再需要為止，你亦可以隨時要求我們刪除。</li><li><strong>Unity 持有的資料：</strong>按 Unity 的政策保留。Unity 表示，部分用於防止欺詐和保安的識別碼最多可保留 24 個月。</li><li><strong>Apple 持有的購買紀錄：</strong>按 Apple 的政策保留。</li></ul>
 
-<h2>6. 你的選擇和權利</h2>
-<ul><li><strong>追蹤：</strong>你可以隨時在 iOS「設定」的「私隱與保安」內的「追蹤」更改決定。</li><li><strong>個人化廣告：</strong>在 Unity 廣告播放時或播放後，點按廣告上的「Data Privacy」圖示，可以拒絕個人化廣告，以及查閱或刪除 Unity 持有的資料。Unity 表示，在部分地區會先徵求你同意才顯示個人化廣告。拒絕後仍會看到廣告，但不影響遊戲功能。</li><li><strong>向 Unity 提出要求：</strong>可電郵至 DPO@unity3d.com。</li><li><strong>向我們提出要求：</strong>視乎你所在地的法律，你可能有權查閱、更正或刪除個人資料、撤回同意，或向當地私隱監管機構投訴。請用下面的電郵聯絡我們。</li></ul>
+<h2>7. 你的選擇和權利</h2>
+<ul><li><strong>追蹤：</strong>你可以隨時在 iOS「設定」的「私隱與保安」內的「追蹤」更改決定。</li><li><strong>個人化廣告：</strong>在 Unity 廣告播放時或播放後，點按廣告上的「Data Privacy」圖示，可以拒絕個人化廣告，以及查閱或刪除 Unity 持有的資料。Unity 表示，在部分地區會先徵求你同意才顯示個人化廣告。拒絕後仍會看到廣告，但不影響遊戲功能。</li><li><strong>退出排行榜：</strong>在遊戲設定頁刪除排行榜資料，就等於撤回同意，之後不會再上傳，除非你再次參加。</li><li><strong>向 Unity 提出要求：</strong>可電郵至 DPO@unity3d.com。</li><li><strong>向我們提出要求：</strong>視乎你所在地的法律，你可能有權查閱、更正或刪除個人資料、撤回同意，或向當地私隱監管機構投訴。請用下面的電郵聯絡我們。</li></ul>
 
-<h2>7. 兒童</h2>
+<h2>8. 兒童</h2>
 <p>遊戲以一般大眾為對象，並非主要供兒童使用，我們不會在知情下收集兒童的個人資料。如果你是家長，並認為孩子向我們提供了個人資料，請聯絡我們，我們會將資料刪除。</p>
 
-<h2>8. 更改本政策</h2>
+<h2>9. 更改本政策</h2>
 <p>如果我們處理資料的方式有變，會更新本頁和生效日期。如有重大更改，會在遊戲內或 App Store 更新說明中通知你。</p>
 
-<h2>9. 聯絡我們</h2>
+<h2>10. 聯絡我們</h2>
 <p>開發者：CS CHAN<br>電郵：<a href="mailto:keepthelighton113@gmail.com">keepthelighton113@gmail.com</a></p>
 </section>
 
 <section id="en" lang="en">
 <h2 style="font-size:32px;margin-top:0">Dust Munchers (吸吸合體) Privacy Policy</h2>
-<p>Effective date: December 23, 2026</p>
+<p>Effective date: December 26, 2026</p>
 <p>This policy explains what data the iOS game Dust Munchers (吸吸合體) (the “Game”) handles, how it is used and what choices you have. The Game is provided by CS CHAN (“we”, “us”).</p>
 <table><thead><tr><th>Data</th><th>Handled by</th><th>Purpose</th></tr></thead><tbody>
-<tr><td>Game progress, coins, skins and settings</td><td>Stored only on your device</td><td>Letting you continue your game</td></tr>
+<tr><td>Game progress, coins, skins, settings, mailbox and daily reward records</td><td>Stored only on your device</td><td>Letting you continue your game</td></tr>
+<tr><td>Player ID, name and game results for the rankings (only if you join)</td><td>Us (stored with Cloudflare)</td><td>Running the online rankings</td></tr>
+<tr><td>IP address when connecting to the game server</td><td>Us (handled through Cloudflare, not saved in a database)</td><td>Receiving mail, running the rankings and limiting requests</td></tr>
 <tr><td>Device, usage and advertising data</td><td>Unity (ad service)</td><td>Showing and measuring ads</td></tr>
 <tr><td>Purchases and payment</td><td>Apple</td><td>Completing and restoring purchases</td></tr></tbody></table>
 
 <h2>1. Data we handle ourselves</h2>
-<p>The Game does not require an account. Your progress, coins, skins, settings, daily ad count, ad-removal status and the IDs of processed App Store transactions are stored on your device. They are not uploaded to us, and we do not run a server that stores player data. If you use iCloud or computer backups, this data may be included in your own backup.</p>
-<p>Apart from the ad service described below, the Game uses no other third-party analytics or crash reporting tools.</p>
+<p>The Game does not require an account. Your progress, coins, skins, settings, daily ad count, received mail and whether you have read or claimed it, daily login reward record, ad-removal status and the IDs of processed App Store transactions are stored on your device. Unless you join the online rankings (see section 2), we do not receive any of your game progress. If you use iCloud or computer backups, this data may be included in your own backup.</p>
+<p><strong>Online mailbox:</strong> whether or not you join the rankings, the Game automatically connects to our server to check for new mail when you open it, return to the lobby or switch back to it. This cannot currently be turned off. The request does not include a player ID or game progress, every player receives the same content, and we do not record who has received, read or claimed any mail. Cloudflare provides the server and must handle your IP address and basic connection data to respond. Your IP address is also used to limit the number of requests in a short time, but we do not save it in a database.</p>
+<p><strong>Daily login rewards:</strong> worked out and recorded only on your device, and never uploaded.</p>
+<p>Apart from the ad service described below and our game server hosted with Cloudflare, the Game uses no other third-party service to collect analytics or crash reports.</p>
 <p>If you email us, we receive your email address and whatever you include. We use it only to answer and handle your enquiry.</p>
 
-<h2>2. Advertising (Unity Ads)</h2>
+<div><h2>2. Online rankings</h2>
+<p>The rankings are optional, and you can play as usual without joining. The Game uploads nothing for the rankings until you tap “Join”. After you join, we store on our server:</p>
+<ul><li><strong>Player identity:</strong> a randomly generated player ID, and a name the Game makes from words and four digits. You can switch to another name, but cannot type your own.</li><li><strong>Totals:</strong> your clean score and total vacuumed, and when you reached them.</li><li><strong>Results for each level:</strong> best cleanliness, number of critters vacuumed and seconds played.</li><li><strong>Game environment:</strong> platform (iOS, Android or other) and game version.</li><li><strong>Security and anti-cheating data:</strong> a hash of the key used to verify you (not the key itself), a play-time allowance, the number of name changes that day and the date, a marker for suspicious scores, and the times your record was created and last updated.</li></ul>
+<p>Your device also stores your player ID, key, name and scores so that your results can keep updating.</p>
+<p>Other players see only your name, ranking scores and rank, not your player ID. Suspicious scores may be hidden.</p>
+<p>We use this data only to run the rankings and prevent cheating. We do not use it for advertising or tracking, or give it to Unity. For the rankings, we do not collect your real name, email address, phone number, Apple Account, advertising identifier or location.</p>
+<p>Cloudflare provides the server and database for the rankings, and processes the data on our instructions as a data processor. Cloudflare must handle your IP address to respond when you connect, and our server also uses it to limit the number of requests in a short time, but does not save it in the rankings database. We choose to keep the database in the Asia-Pacific region, but cannot guarantee its actual location, and your connection may be handled by a Cloudflare data centre near you. Your data may therefore be processed outside the place where you live. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p></div>
+
+<h2>3. Advertising (Unity Ads)</h2>
 <p>The Game uses Unity Ads to show interstitial ads, and rewarded ads that you choose to watch. Unity’s software collects data automatically within the Game. According to Unity’s published information, this includes:</p>
 <ul><li>Device identifiers and a user identifier assigned by Unity</li><li>IP address and approximate location, such as your country or region</li><li>Device model, language, screen size and connection type</li><li>Interactions in the Game, and ads you have seen or tapped</li><li>Purchase history</li><li>Performance data about the ad software</li><li>Anything you submit when you report an ad</li></ul>
 <p>Unity uses this data to select, show and measure ads, for analytics, to prevent fraud, and to maintain and improve its services. Unity handles this data as a data controller under its own policy and may process it in other countries or regions. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> and the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
 <p>The Game asks, through iOS, whether you allow tracking. If you allow it, Unity can access your advertising identifier (IDFA) to show more relevant ads and measure how ads perform. If you decline, Unity does not receive the IDFA, but still collects the other data listed above to provide ads. Either way, you can play and claim ad rewards as usual.</p>
 <p>After you buy ad removal, the Game no longer shows interstitial ads. Because you can still choose to watch rewarded ads, Unity’s software continues to run and collect data.</p>
 
-<h2>3. In-app purchases</h2>
+<h2>4. In-app purchases</h2>
 <p>Ad removal, stamina refills and coin packs are bought through the Apple App Store. Apple processes the payment, and we never receive your card number or other payment details. The Game receives the transaction result from Apple so that it can deliver what you bought or restore ad removal. Apple also provides us with sales reports. See <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
 
-<h2>4. Sharing data</h2>
-<p>We do not exchange your personal data for money. However, in places such as California, providing data to Unity for advertising may legally count as “selling” or “sharing” personal information. You can opt out as described in section 6. Data in the Game is handled only by Unity and Apple as described above, or disclosed where the law requires it. We share data only with third parties that give user data the same or equal protection as this policy and Apple’s App Review Guidelines require.</p>
+<h2>5. Sharing data</h2>
+<p>We do not exchange your personal data for money. However, in places such as California, providing data to Unity for advertising may legally count as “selling” or “sharing” personal information. You can opt out as described in section 7. Data in the Game is only handled by Unity, Apple and Cloudflare as described above, shown in the rankings, or disclosed where the law requires it. We share data only with third parties that give user data the same or equal protection as this policy and Apple’s App Review Guidelines require.</p>
 
-<h2>5. Retention and deletion</h2>
-<ul><li><strong>Game save:</strong> kept on your device and deleted when you delete the Game. You manage any copies in your backups, and restoring a backup may bring the save back.</li><li><strong>Emails you send us:</strong> kept only until your enquiry is resolved and they are no longer needed. You can ask us to delete them at any time.</li><li><strong>Data held by Unity:</strong> kept under Unity’s policy. Unity states that some identifiers used for fraud prevention and security may be kept for up to 24 months.</li><li><strong>Purchase records held by Apple:</strong> kept under Apple’s policy.</li></ul>
+<h2>6. Retention and deletion</h2>
+<ul><li><strong>Game save (including mailbox and daily reward records):</strong> kept on your device and deleted when you delete the Game. You manage any copies in your backups, and restoring a backup may bring the save back.</li><li><strong>Rankings data:</strong> you can tap “Delete ranking data” in the Game’s settings at any time. Resetting your game save also deletes it. If you are online, the data is deleted from the server right away. If you are offline, uploads stop right away and the data is deleted the next time the Game connects. Copies in backups are kept for up to 7 more days. Data is deleted automatically after 365 days without a new score. Removing the Game alone does not delete the data on the server, so delete it in settings first. If you have already removed the Game, email us your ranking name and approximate scores so that we can verify and handle your request.</li><li><strong>Emails you send us:</strong> kept only until your enquiry is resolved and they are no longer needed. You can ask us to delete them at any time.</li><li><strong>Data held by Unity:</strong> kept under Unity’s policy. Unity states that some identifiers used for fraud prevention and security may be kept for up to 24 months.</li><li><strong>Purchase records held by Apple:</strong> kept under Apple’s policy.</li></ul>
 
-<h2>6. Your choices and rights</h2>
-<ul><li><strong>Tracking:</strong> you can change your decision at any time in iOS Settings, under Privacy &amp; Security, then Tracking.</li><li><strong>Personalised ads:</strong> during or after a Unity ad, tap the “Data Privacy” icon on the ad to opt out of personalised ads, or to access or delete data held by Unity. Unity states that in some regions it asks for your consent before showing personalised ads. You will still see ads after opting out, and the Game’s features are not affected.</li><li><strong>Requests to Unity:</strong> email DPO@unity3d.com.</li><li><strong>Requests to us:</strong> depending on the law where you live, you may have the right to access, correct or delete your personal data, withdraw consent, or complain to your local privacy regulator. Contact us at the email address below.</li></ul>
+<h2>7. Your choices and rights</h2>
+<ul><li><strong>Tracking:</strong> you can change your decision at any time in iOS Settings, under Privacy &amp; Security, then Tracking.</li><li><strong>Personalised ads:</strong> during or after a Unity ad, tap the “Data Privacy” icon on the ad to opt out of personalised ads, or to access or delete data held by Unity. Unity states that in some regions it asks for your consent before showing personalised ads. You will still see ads after opting out, and the Game’s features are not affected.</li><li><strong>Leaving the rankings:</strong> deleting your ranking data in the Game’s settings withdraws your consent. Nothing more is uploaded unless you join again.</li><li><strong>Requests to Unity:</strong> email DPO@unity3d.com.</li><li><strong>Requests to us:</strong> depending on the law where you live, you may have the right to access, correct or delete your personal data, withdraw consent, or complain to your local privacy regulator. Contact us at the email address below.</li></ul>
 
-<h2>7. Children</h2>
+<h2>8. Children</h2>
 <p>The Game is for a general audience and is not directed primarily at children. We do not knowingly collect personal data from children. If you are a parent and believe your child has given us personal data, contact us and we will delete it.</p>
 
-<h2>8. Changes to this policy</h2>
+<h2>9. Changes to this policy</h2>
 <p>If the way we handle data changes, we will update this page and its effective date. We will announce significant changes in the Game or in the App Store release notes.</p>
 
-<h2>9. Contact us</h2>
+<h2>10. Contact us</h2>
 <p>Developer: CS CHAN<br>Email: <a href="mailto:keepthelighton113@gmail.com">keepthelighton113@gmail.com</a></p>
 </section>
 </main><footer></footer></body></html>
