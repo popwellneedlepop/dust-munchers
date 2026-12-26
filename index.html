@@ -30,11 +30,11 @@ section[lang=en]{border-top:3px solid var(--ink);margin-top:64px;padding-top:32p
 <tr><td>排行榜的玩家編號、名稱、遊戲成績和每週獎勵紀錄（只限參加者）</td><td>我們（存放在 Cloudflare）</td><td>運作網上排行榜和發放每週獎勵</td></tr>
 <tr><td>連線到遊戲伺服器時的 IP 位址</td><td>我們（經 Cloudflare 處理，不存入資料庫）</td><td>接收信件、運作排行榜、發放每週獎勵和限制請求次數</td></tr>
 <tr><td>裝置、使用情況和廣告資料</td><td>Unity（廣告服務）</td><td>顯示和量度廣告</td></tr>
-<tr><td>購買和付款</td><td>Apple</td><td>完成和恢復購買</td></tr>
+<tr><td>購買和付款</td><td>Apple</td><td>完成、續訂和恢復購買</td></tr>
 </tbody></table>
 
 <h2>1. 我們自己處理的資料</h2>
-<p>遊戲不需要註冊帳戶。遊戲進度、金幣、造型、設定、每日觀看廣告次數、收到的信件和其已讀及已領狀態、每日登入獎勵的領取紀錄、免廣告卡狀態和已處理的 App Store 交易編號都儲存在你的裝置。除非你參加網上排行榜（見第 2 節），否則我們不會收到任何遊戲進度。如果你開啟了 iCloud 或電腦備份，這些資料可能會包括在你自己的備份之內。</p>
+<p>遊戲不需要註冊帳戶。遊戲進度、金幣、造型、設定、每日觀看廣告次數、收到的信件和其已讀及已領狀態、每日登入獎勵的領取紀錄、永久免廣告狀態、月卡是否有效，以及已處理的 App Store 交易編號都儲存在你的裝置。除非你參加網上排行榜（見第 2 節），否則我們不會收到任何遊戲進度。如果你開啟了 iCloud 或電腦備份，這些資料可能會包括在你自己的備份之內。</p>
 <p><strong>線上信箱：</strong>無論你有沒有參加排行榜，遊戲都會在開啟、返回大廳或切換回遊戲時，自動連線到我們的伺服器查看有沒有新信件，目前不能關閉。這項請求不包含玩家編號或遊戲進度，所有玩家收到的內容都一樣，我們也不會記錄誰收過、看過或領取過這些信件。排行榜每週獎勵雖然也會放入信箱，但會另外連線接收，只限同意參加的玩家（見第 2 節）。伺服器由 Cloudflare 提供，連線時必須處理你的 IP 位址和一般連線資料才能回應，也會用 IP 位址限制短時間內的請求次數，但我們不會把它存入資料庫。</p>
 <p><strong>每日登入獎勵：</strong>只在你的裝置計算和記錄，不會上傳。</p>
 <p>除下文所述的廣告服務和我們放在 Cloudflare 的遊戲伺服器外，遊戲沒有使用其他第三方服務來收集分析資料或當機報告。</p>
@@ -55,10 +55,11 @@ section[lang=en]{border-top:3px solid var(--ink);margin-top:64px;padding-top:32p
 <ul><li>裝置識別碼和 Unity 編配的使用者識別碼</li><li>IP 位址，以及大概位置，例如所在國家或地區</li><li>裝置型號、語言、螢幕大小和網絡類型</li><li>在遊戲內的互動，以及看過或點按過的廣告</li><li>購買紀錄</li><li>廣告程式的效能資料</li><li>你舉報廣告時提交的內容</li></ul>
 <p>Unity 使用這些資料來選擇、顯示和量度廣告，進行分析，防止欺詐，以及維持和改善其服務。Unity 會以資料控制者的身分，按照自己的政策處理這些資料，並可能在其他國家或地區處理。詳情請看 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 遊戲玩家及應用程式使用者私隱政策</a>和 <a href="https://unity.com/legal/privacy-policy">Unity 私隱政策</a>。</p>
 <p>遊戲會透過 iOS 詢問你是否允許「追蹤」。如果你允許，Unity 可以取得你的廣告識別碼（IDFA），用來顯示更合適的廣告和量度廣告成效。如果你拒絕，Unity 不會取得 IDFA，但仍會收集上述其他資料來提供廣告。無論你怎樣選擇，都可以照常遊玩和領取廣告獎勵。</p>
-<p>購買免廣告卡後，遊戲不會再顯示插頁廣告。由於你仍可選擇觀看獎勵廣告，Unity 的程式會繼續運作和收集資料。</p>
+<p>購買「永久免廣告」後，或月卡有效期間，遊戲不會顯示關卡之間的插頁廣告。獎勵廣告不包括在內，仍要觀看才可領取獎勵。由於你仍可選擇觀看獎勵廣告，Unity 的程式會繼續運作和收集資料。</p>
 
 <h2>4. 遊戲內購買</h2>
-<p>免廣告卡、體力 +5 和金幣包都經 Apple App Store 購買。付款由 Apple 處理，我們不會收到你的信用卡號碼或其他付款資料。遊戲會從 Apple 取得交易結果，用來發放你購買的項目，或恢復免廣告卡。Apple 亦會向我們提供銷售報告。詳情請看 <a href="https://www.apple.com/legal/privacy/">Apple 私隱政策</a>。</p>
+<p>永久免廣告、月卡、體力 +5 和金幣包都經 Apple App Store 購買。付款、續費和退款由 Apple 處理，我們不會收到你的信用卡號碼或其他付款資料。遊戲會從 Apple 取得交易結果和訂閱狀態（例如到期日，以及訂閱有沒有取消或退款），用來發放你購買的項目，或恢復永久免廣告和月卡。遊戲只在你的裝置處理這些資料，不會把它們傳送到我們的伺服器或 Unity。Apple 亦會向我們提供不會識別你身分的銷售和訂閱報告。詳情請看 <a href="https://www.apple.com/legal/privacy/">Apple 私隱政策</a>。</p>
+<p>月卡是自動續費的訂閱，管理和取消方法請看<a href="support.html">支援頁</a>。</p>
 
 <h2>5. 分享資料</h2>
 <p>我們不會以你的個人資料換取金錢。不過，在美國加州等地，為廣告目的向 Unity 提供資料，可能會被法律視為「出售」或「分享」個人資料。你可以按第 7 節的方法拒絕。遊戲內的資料只會按上文所述由 Unity、Apple 和 Cloudflare 處理、在排行榜公開，或在法律要求時披露。我們只會與為使用者資料提供與本政策及 Apple《App 審查指引》相同或同等保護的第三方分享資料。</p>
@@ -88,10 +89,10 @@ section[lang=en]{border-top:3px solid var(--ink);margin-top:64px;padding-top:32p
 <tr><td>Player ID, name, game results and weekly reward records for the rankings (only if you join)</td><td>Us (stored with Cloudflare)</td><td>Running the online rankings and giving weekly rewards</td></tr>
 <tr><td>IP address when connecting to the game server</td><td>Us (handled through Cloudflare, not saved in a database)</td><td>Receiving mail, running the rankings, giving weekly rewards and limiting requests</td></tr>
 <tr><td>Device, usage and advertising data</td><td>Unity (ad service)</td><td>Showing and measuring ads</td></tr>
-<tr><td>Purchases and payment</td><td>Apple</td><td>Completing and restoring purchases</td></tr></tbody></table>
+<tr><td>Purchases and payment</td><td>Apple</td><td>Completing, renewing and restoring purchases</td></tr></tbody></table>
 
 <h2>1. Data we handle ourselves</h2>
-<p>The Game does not require an account. Your progress, coins, skins, settings, daily ad count, received mail and whether you have read or claimed it, daily login reward record, ad-removal status and the IDs of processed App Store transactions are stored on your device. Unless you join the online rankings (see section 2), we do not receive any of your game progress. If you use iCloud or computer backups, this data may be included in your own backup.</p>
+<p>The Game does not require an account. Your progress, coins, skins, settings, daily ad count, received mail and whether you have read or claimed it, daily login reward record, permanent no-ads status, whether a monthly card is active, and the IDs of processed App Store transactions are stored on your device. Unless you join the online rankings (see section 2), we do not receive any of your game progress. If you use iCloud or computer backups, this data may be included in your own backup.</p>
 <p><strong>Online mailbox:</strong> whether or not you join the rankings, the Game automatically connects to our server to check for new mail when you open it, return to the lobby or switch back to it. This cannot currently be turned off. The request does not include a player ID or game progress, every player receives the same content, and we do not record who has received, read or claimed this mail. Weekly ranking rewards also arrive in the mailbox, but use a separate connection and are only for players who agree to them (see section 2). Cloudflare provides the server and must handle your IP address and basic connection data to respond. Your IP address is also used to limit the number of requests in a short time, but we do not save it in a database.</p>
 <p><strong>Daily login rewards:</strong> worked out and recorded only on your device, and never uploaded.</p>
 <p>Apart from the ad service described below and our game server hosted with Cloudflare, the Game uses no other third-party service to collect analytics or crash reports.</p>
@@ -112,10 +113,11 @@ section[lang=en]{border-top:3px solid var(--ink);margin-top:64px;padding-top:32p
 <ul><li>Device identifiers and a user identifier assigned by Unity</li><li>IP address and approximate location, such as your country or region</li><li>Device model, language, screen size and connection type</li><li>Interactions in the Game, and ads you have seen or tapped</li><li>Purchase history</li><li>Performance data about the ad software</li><li>Anything you submit when you report an ad</li></ul>
 <p>Unity uses this data to select, show and measure ads, for analytics, to prevent fraud, and to maintain and improve its services. Unity handles this data as a data controller under its own policy and may process it in other countries or regions. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> and the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
 <p>The Game asks, through iOS, whether you allow tracking. If you allow it, Unity can access your advertising identifier (IDFA) to show more relevant ads and measure how ads perform. If you decline, Unity does not receive the IDFA, but still collects the other data listed above to provide ads. Either way, you can play and claim ad rewards as usual.</p>
-<p>After you buy ad removal, the Game no longer shows interstitial ads. Because you can still choose to watch rewarded ads, Unity’s software continues to run and collect data.</p>
+<p>After you buy permanent no-ads, or while a monthly card is active, the Game does not show the interstitial ads between levels. Rewarded ads are not included, so you still watch them to claim their rewards. Because you can still choose to watch rewarded ads, Unity’s software continues to run and collect data.</p>
 
 <h2>4. In-app purchases</h2>
-<p>Ad removal, +5 energy and coin packs are bought through the Apple App Store. Apple processes the payment, and we never receive your card number or other payment details. The Game receives the transaction result from Apple so that it can deliver what you bought or restore ad removal. Apple also provides us with sales reports. See <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+<p>Permanent no-ads, the monthly card, +5 energy and coin packs are bought through the Apple App Store. Apple handles payments, renewals and refunds, and we never receive your card number or other payment details. The Game receives the transaction result and subscription status from Apple (such as the expiry date, and whether it was cancelled or refunded) so that it can deliver what you bought, or restore permanent no-ads and the monthly card. The Game handles this data only on your device and does not send it to our server or to Unity. Apple also gives us sales and subscription reports that do not identify you. See <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+<p>The monthly card is an auto-renewing subscription. See the <a href="support.html">support page</a> for how to manage or cancel it.</p>
 
 <h2>5. Sharing data</h2>
 <p>We do not exchange your personal data for money. However, in places such as California, providing data to Unity for advertising may legally count as “selling” or “sharing” personal information. You can opt out as described in section 7. Data in the Game is only handled by Unity, Apple and Cloudflare as described above, shown in the rankings, or disclosed where the law requires it. We share data only with third parties that give user data the same or equal protection as this policy and Apple’s App Review Guidelines require.</p>
