@@ -93,7 +93,7 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><style>#sa{position:fixed;visibility:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}html,body{overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}</style><script>addEventListener("DOMContentLoaded",function(){var d=document.createElement("div");d.id="sa";document.body.appendChild(d)})</script>
-	<script>(function(){var P={"index.wasm": [39514754, "wasm0.wasm", "wasm1.wasm", "wasm2.wasm", "wasm3.wasm", "wasm4.wasm"], "index.pck": [31840268, "pck0.wasm", "pck1.wasm", "pck2.wasm", "pck3.wasm"]},of=window.fetch;window.fetch=function(u,o){var s=String(u&&u.url||u),n=s.split("?")[0].split("/").pop(),p=P[n];if(!p)return of.apply(this,arguments);
+	<script>(function(){var P={"index.wasm": [39514754, "wasm0.wasm", "wasm1.wasm", "wasm2.wasm", "wasm3.wasm", "wasm4.wasm"], "index.pck": [18561532, "data2a.wasm", "data2b.wasm"]},of=window.fetch;window.fetch=function(u,o){var s=String(u&&u.url||u),n=s.split("?")[0].split("/").pop(),p=P[n];if(!p)return of.apply(this,arguments);
 var i=1,r=null;var next=function(){return of(new URL(p[i++],location.href)).then(function(x){if(!x.ok)throw new Error(x.status);r=x.body.getReader();});};
 return next().then(function(){var st=new ReadableStream({pull:function(c){var go=function(){return r.read().then(function(v){if(!v.done){c.enqueue(v.value);return;}if(i<p.length)return next().then(go);c.close();});};return go();}});
 return new Response(st,{status:200,headers:{"Content-Type":n==="index.wasm"?"application/wasm":"application/octet-stream","Content-Length":String(p[0])}});});};})();</script></head>
@@ -114,7 +114,7 @@ return new Response(st,{status:200,headers:{"Content-Type":n==="index.wasm"?"app
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":31840268,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":18561532,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
